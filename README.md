@@ -1,0 +1,6 @@
+# Multi-Antenna Phase-Interferometer & MUSIC Super-Resolution AoA Direction-Finding Engine
+
+An industrial-grade **RF Direction Finding (`DF`) & Array Signal Processing Engine** in **Python & NumPy** implementing an **8-Element Uniform Linear Array (`ULA`)** spatial covariance eigen-decomposer and **MUSIC (`Multiple Signal Classification`)** super-resolution Angle-of-Arrival (`AoA`) estimator capable of resolving sub-Rayleigh emitters (`-34.5°`, `+12.0°`, and `+18.5°`) with **0.0° bearing error**.
+
+## MUSIC Super-Resolution AoA Direction-Finding Dashboard
+![MUSIC AoA Dashboard](results/music_aoa_df_dashboard.png)

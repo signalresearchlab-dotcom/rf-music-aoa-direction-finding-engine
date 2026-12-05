@@ -1,0 +1,22 @@
+{
+  "system": "8-Element ULA Phase-Interferometer & MUSIC Super-Resolution AoA DF Engine",
+  "antenna_elements": 8,
+  "snapshots": 4096,
+  "estimated_emitter_count": 3,
+  "true_bearings_deg": [
+    -34.5,
+    12.0,
+    18.5
+  ],
+  "detected_bearings_deg": [
+    -34.5,
+    12.0,
+    18.5
+  ],
+  "bearing_errors_deg": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "max_bearing_error_deg": 0.0
+}
