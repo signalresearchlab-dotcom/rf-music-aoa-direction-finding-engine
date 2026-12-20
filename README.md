@@ -4,3 +4,11 @@ An industrial-grade **RF Direction Finding (`DF`) & Array Signal Processing Engi
 
 ## MUSIC Super-Resolution AoA Direction-Finding Dashboard
 ![MUSIC AoA Dashboard](results/music_aoa_df_dashboard.png)
+
+---
+
+## Author & License
+
+- **Author:** Shahnawaz Khurram — Principal RF & DSP Engineer
+- **Organization:** [Signal Research Lab](https://github.io)
+- **License:** MIT License (`Copyright (c) 2026 Shahnawaz Khurram — Signal Research Lab`)
