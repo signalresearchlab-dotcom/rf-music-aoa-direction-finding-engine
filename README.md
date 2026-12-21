@@ -15,4 +15,4 @@ An industrial-grade **RF Direction Finding (`DF`) & Array Signal Processing Engi
 
 ## Consulting, Custom R&D & Collaboration
 
-![Signal Research Lab — Consulting & Collaboration](https://github.com/signalresearchlab-dotcom)
+![Signal Research Lab — Consulting & Collaboration](https://raw.githubusercontent.com/signalresearchlab-dotcom/rf-music-aoa-direction-finding-engine/main/SIGNAL_RESEARCH_LAB_SERVICES.png)
